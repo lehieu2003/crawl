@@ -1,0 +1,93 @@
+[
+  {
+    "url": "https://savourebakery.com/san-pham/kem-ca-phe-48.html",
+    "name": "Kem cà phê",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem cà phê",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Ca-Phe.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-chuoi-dua-50.html",
+    "name": "Kem chuối dừa",
+    "category": "Kem",
+    "price": "17.000 VNĐ",
+    "description": "Kem chuối dừa",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Chuoi-Dua.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kemchuoidua.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-chuoi-vang-49.html",
+    "name": "Kem chuối vàng",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem chuối vàng",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Chuoi.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-dau-47.html",
+    "name": "Kem dâu",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem dâu",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Dau.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-dau-do-45.html",
+    "name": "Kem đậu đỏ",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem đậu đỏ",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Dau-Do.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-dau-xanh-46.html",
+    "name": "Kem đậu xanh",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem đậu xanh",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Dau-Xanh.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-socola-43.html",
+    "name": "Kem socola",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem socola",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Socola.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-tra-xanh-44.html",
+    "name": "Kem trà xanh",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem trà xanh",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Tra-Xanh.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/kem-vani-42.html",
+    "name": "Kem vani",
+    "category": "Kem",
+    "price": "13.000 VNĐ",
+    "description": "Kem vani",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Kem/Kem-Vani.jpg"
+    ]
+  }
+]

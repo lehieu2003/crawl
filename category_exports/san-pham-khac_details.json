@@ -1,0 +1,82 @@
+[
+  {
+    "url": "https://savourebakery.com/san-pham/bo-dia-bac-amp-muong-34.html",
+    "name": "Bộ đĩa bạc & muỗng",
+    "category": "Sản Phẩm Khác",
+    "price": "15.000 VNĐ",
+    "description": "Bộ đĩa bạc & muỗng",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Dia-Bac.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/nen-sec-32.html",
+    "name": "Nến sẹc",
+    "category": "Sản Phẩm Khác",
+    "price": "12.000 VNĐ",
+    "description": "Nến sẹc",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Nen-Sec.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/nen-vi-nho-33.html",
+    "name": "Nến vỉ nhỏ",
+    "category": "Sản Phẩm Khác",
+    "price": "10.000 VNĐ",
+    "description": "Nến vỉ nhỏ",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Nyn-Vy.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/non-12-con-giap-35.html",
+    "name": "Nón 12 con giáp",
+    "category": "Sản Phẩm Khác",
+    "price": "15.000 VNĐ",
+    "description": "Nón 12 con giáp",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Non-Hinh-Thu.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/non-sinh-nhat-lon-36.html",
+    "name": "Nón sinh nhật lớn",
+    "category": "Sản Phẩm Khác",
+    "price": "15.000 VNĐ",
+    "description": "Nón sinh nhật lớn",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Pk-8.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/phao-bong-nho-29.html",
+    "name": "Pháo bông nhỏ",
+    "category": "Sản Phẩm Khác",
+    "price": "15.000 VNĐ",
+    "description": "Pháo bông nhỏ",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Phao-Bong-Nho.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/phao-hoa-dang-30.html",
+    "name": "Pháo hoa đăng",
+    "category": "Sản Phẩm Khác",
+    "price": "40.000 VNĐ",
+    "description": "Pháo hoa đăng",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Phao-Hoa-Dang.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/xit-tuyet-31.html",
+    "name": "Xịt tuyết",
+    "category": "Sản Phẩm Khác",
+    "price": "21.000 VNĐ",
+    "description": "Xịt tuyết",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Phu-kien/370-Fw-Xit-Tuyet.jpg"
+    ]
+  }
+]

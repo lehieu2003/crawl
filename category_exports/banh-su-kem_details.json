@@ -1,0 +1,100 @@
+[
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-bap-man-236.html",
+    "name": "Bánh Su Kem Bắp Mặn",
+    "category": "Bánh Su Kem",
+    "price": "25.000 VNĐ",
+    "description": "Bánh Su Kem Bắp Mặn Savouré với kem tươi mát lạnh nhân kem bắp béo mịn hòa vị mặn tinh tế. Phù hợp ăn vặt, đãi tiệc, giao nhanh trong ngày.",
+    "images": [
+      "https://savourebakery.com/storage/images/Bapman-Version1.png",
+      "https://savourebakery.com/storage/images/Dia-Su-Bap-Man.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-chanh-day-220.html",
+    "name": "Bánh Su Kem Chanh Dây",
+    "category": "Bánh Su Kem",
+    "price": "25.000 VNĐ",
+    "description": "Bánh su kem chanh dây",
+    "images": [
+      "https://savourebakery.com/storage/files/Chanh-Day.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-khoai-mon-219.html",
+    "name": "Bánh Su Kem Khoai Môn",
+    "category": "Bánh Su Kem",
+    "price": "25.000 VNĐ",
+    "description": "Bánh Su Kem Khoai Môn",
+    "images": [
+      "https://savourebakery.com/storage/files/Khoai-Mon-.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-savoure-41.html",
+    "name": "Bánh Su Kem Savouré",
+    "category": "Bánh Su Kem",
+    "price": "33.000 VNĐ",
+    "description": "Bánh su kem",
+    "images": [
+      "https://savourebakery.com/storage/images/Su-Kem-Signature.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-lanh/435762136-841980311293231-204106694698287943-N.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-lanh/435894378-841979804626615-7901190069303039343-N.jpg",
+      "https://savourebakery.com/storage/files/503612248-1144542381037021-7107646146526083939-N.jpg",
+      "https://savourebakery.com/storage/files/501041586-1144542367703689-8769116891024673972-N.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-sua-ca-phe-muoi-243.html",
+    "name": "Bánh Su Kem Sữa Cà Phê Muối",
+    "category": "Bánh Su Kem",
+    "price": "36.000 VNĐ",
+    "description": "Bánh Su Kem Sữa Cà Phê Muối với vỏ Bánh Su Kem Signature mềm dai, nhân kem sữa béo nhẹ, mịn màng kết hợp nhân cà phê muối thơm đậm đà, ngon trọn vị.",
+    "images": [
+      "https://savourebakery.com/storage/images/Su-Cf-Muoi-1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-sua-chanh-day-242.html",
+    "name": "Bánh Su Kem Sữa Chanh Dây",
+    "category": "Bánh Su Kem",
+    "price": "36.000 VNĐ",
+    "description": "Bánh Su Kem Sữa Chanh Dây với vỏ Bánh Su Kem Signature mềm mịn, kem sữa béo nhẹ, mịn màng, thêm nhân chanh dây khóa trọn vị chua ngọt tươi mát.",
+    "images": [
+      "https://savourebakery.com/storage/images/Su-Chanh-Day.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-kem-tra-ba-tuoc-218.html",
+    "name": "Bánh Su Kem Trà Bá Tước",
+    "category": "Bánh Su Kem",
+    "price": "25.000 VNĐ",
+    "description": "Bánh Su Kem trà Bá Tước",
+    "images": [
+      "https://savourebakery.com/storage/images/Su-Kem-Tra-Ba-Tuoc.png",
+      "https://savourebakery.com/storage/images/Su-Kem-Tra-Ba-Tuoc-2.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-pho-mai-204.html",
+    "name": "Bánh Su Phô Mai",
+    "category": "Bánh Su Kem",
+    "price": "25.000 VNĐ",
+    "description": "Bánh Su Phô Mai",
+    "images": [
+      "https://savourebakery.com/storage/files/Su-Pho-Mai.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-su-so-co-la-203.html",
+    "name": "Bánh Su Sô Cô La",
+    "category": "Bánh Su Kem",
+    "price": "36.000 VNĐ",
+    "description": "Bánh Su Sô Cô La",
+    "images": [
+      "https://savourebakery.com/storage/images/Su-So-Co-La-Web.jpg",
+      "https://savourebakery.com/storage/files/440350901-854320240059238-8273751968177726541-N.jpg",
+      "https://savourebakery.com/storage/files/440336491-854320253392570-3934843849141180695-N.jpg"
+    ]
+  }
+]

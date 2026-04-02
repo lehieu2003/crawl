@@ -1,0 +1,94 @@
+[
+  {
+    "url": "https://savourebakery.com/san-pham/banh-macaron-mini-173.html",
+    "name": "Bánh Macaron Mini",
+    "category": "Bánh Quy",
+    "price": "49.000 VNĐ",
+    "description": "Bánh Macaron Mini",
+    "images": [
+      "https://savourebakery.com/storage/images/3-Version1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-bo-dau-phong-17.html",
+    "name": "Bánh quy bơ đậu phộng",
+    "category": "Bánh Quy",
+    "price": "25.000 VNĐ",
+    "description": "Bánh quy bơ đậu phộng",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Quy-Bo-Dau-Phong-2.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Quy-Bo-Dau-Phong.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Quy-Bo-Dau-Phong-3.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-ca-phe-175.html",
+    "name": "Bánh Quy Cà Phê",
+    "category": "Bánh Quy",
+    "price": "49.000 VNĐ",
+    "description": "Bánh Quy Cà Phê",
+    "images": [
+      "https://savourebakery.com/storage/images/1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-dua-177.html",
+    "name": "Bánh Quy Dừa",
+    "category": "Bánh Quy",
+    "price": "39.000 VNĐ",
+    "description": "Bánh Quy Dừa",
+    "images": [
+      "https://savourebakery.com/storage/images/2-Version2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-hanh-nhan-savoure-172.html",
+    "name": "Bánh Quy Hạnh Nhân Savouré",
+    "category": "Bánh Quy",
+    "price": "39.000 VNĐ",
+    "description": "Bánh Quy Hạnh Nhân Savouré, bánh su kem",
+    "images": [
+      "https://savourebakery.com/storage/images/4-Version1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-so-co-la-hanh-nhan-176.html",
+    "name": "Bánh Quy Số Cô La Hạnh Nhân",
+    "category": "Bánh Quy",
+    "price": "45.000 VNĐ",
+    "description": "Bánh Quy Số Cô La Hạnh Nhân",
+    "images": [
+      "https://savourebakery.com/storage/images/6-Version1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-quy-trai-cay-174.html",
+    "name": "Bánh Quy Trái Cây",
+    "category": "Bánh Quy",
+    "price": "55.000 VNĐ",
+    "description": "Bánh Quy Trái Cây",
+    "images": [
+      "https://savourebakery.com/storage/images/5.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/cookies-mini-98.html",
+    "name": "Cookies mini",
+    "category": "Bánh Quy",
+    "price": "15.000 VNĐ",
+    "description": "Cookies mini",
+    "images": [
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Banh-Quy-Nho.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/set-qua-tang-cookies-188.html",
+    "name": "Set Quà Tặng Cookies",
+    "category": "Bánh Quy",
+    "price": "235.000 VNĐ",
+    "description": "Set Quà Tặng Cookies",
+    "images": [
+      "https://savourebakery.com/storage/images/Hop-Qua-Set-4.jpg"
+    ]
+  }
+]

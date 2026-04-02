@@ -1,0 +1,268 @@
+[
+  {
+    "url": "https://savourebakery.com/san-pham/banh-bong-lan-cam-hat-chia-21.html",
+    "name": "Bánh bông lan cam hạt chia",
+    "category": "Bánh Nướng",
+    "price": "19.000 VNĐ",
+    "description": "Bánh bông lan cam hạt chia",
+    "images": [
+      "https://savourebakery.com/storage/images/Bong-Lan-Cam-Hat-Chia.jpg",
+      "https://savourebakery.com/storage/images/Bong-Lan-Cam-Hat-Chia2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-bong-lan-chuoi-103.html",
+    "name": "Bánh bông lan chuối",
+    "category": "Bánh Nướng",
+    "price": "16.000 VNĐ",
+    "description": "Bông lan chuối",
+    "images": [
+      "https://savourebakery.com/storage/images/Bong-Lan-Chuoi.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-bong-lan-so-co-la-70.html",
+    "name": "Bánh bông lan sô cô la",
+    "category": "Bánh Nướng",
+    "price": "19.000 VNĐ",
+    "description": "Bánh bông lan sô cô la",
+    "images": [
+      "https://savourebakery.com/storage/images/Bong-Lan-Socola.jpg",
+      "https://savourebakery.com/storage/images/Bonglansocola1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-cha-bong-ga-81.html",
+    "name": "Bánh chà bông gà",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Bánh chà bông gà",
+    "images": [
+      "https://savourebakery.com/storage/images/Cha-Bong-Ga.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-cha-bong-ga-cay-83.html",
+    "name": "Bánh chà bông gà cay",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Bánh chà bông heo cay",
+    "images": [
+      "https://savourebakery.com/storage/images/Cha-Bong-Ga-Cay.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-cha-bong-heo-82.html",
+    "name": "Bánh chà bông heo",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Bánh chà bông heo",
+    "images": [
+      "https://savourebakery.com/storage/images/Cha-Bong-Heo-Version1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-croissant-trung-muoi-19.html",
+    "name": "Bánh Croissant trứng muối",
+    "category": "Bánh Nướng",
+    "price": "20.000 VNĐ",
+    "description": "Bánh Croissant trứng muối",
+    "images": [
+      "https://savourebakery.com/storage/images/Croissant-Trung-Muoi.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Banh-Sung-Trau-2.jpg",
+      "https://savourebakery.com/storage/images/Banh-Croissant-Trung-Muoi2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-cua-mini-91.html",
+    "name": "Bánh cua mini",
+    "category": "Bánh Nướng",
+    "price": "19.000 VNĐ",
+    "description": "Bánh cua mini",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-16-07-07-17-Thg-3-2026.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-cua-pho-mai-92.html",
+    "name": "Bánh cua phô mai",
+    "category": "Bánh Nướng",
+    "price": "12.000 VNĐ",
+    "description": "Bánh cua phô mai",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-09-37-21-17-Thg-3-2026-Version1.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-dua-luoi-74.html",
+    "name": "Bánh dừa lưới",
+    "category": "Bánh Nướng",
+    "price": "19.000 VNĐ",
+    "description": "Bánh dừa lưới",
+    "images": [
+      "https://savourebakery.com/storage/images/Banh-Mi-Dua-Luoi.jpg",
+      "https://savourebakery.com/storage/images/Banh-Mi-Dua-Luoi-2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-hinh-sau-kem-custard-18.html",
+    "name": "Bánh hình sâu kem Custard",
+    "category": "Bánh Nướng",
+    "price": "16.000 VNĐ",
+    "description": "Bánh hình sâu kem Custard",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-10-14-18-17-Thg-3-2026.png",
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Banh-Sau-Kem-2.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-nuong/Banh-Sau-Kem-1.jpg",
+      "https://savourebakery.com/storage/images/Banh-Hinh-Sau-Kem-2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-mi-bo-toi-99.html",
+    "name": "Bánh mì bơ tỏi",
+    "category": "Bánh Nướng",
+    "price": "35.000 VNĐ",
+    "description": "Bánh mì bơ tỏi",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-08-27-15-18-Thg-3-2026.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-mi-say-bo-toi-196.html",
+    "name": "Bánh Mì Sấy Bơ Tỏi",
+    "category": "Bánh Nướng",
+    "price": "18.000 VNĐ",
+    "description": "Bánh Mì Sấy Bơ Tỏi",
+    "images": [
+      "https://savourebakery.com/storage/images/Banh-Mi-Say-Bo-Toi.png",
+      "https://savourebakery.com/storage/images/Mi-Say-Bo-Toi-2.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/banh-sung-trau-pho-mai-157.html",
+    "name": "Bánh sừng trâu phô mai",
+    "category": "Bánh Nướng",
+    "price": "17.000 VNĐ",
+    "description": "Bánh sừng trâu phô mai",
+    "images": [
+      "https://savourebakery.com/storage/images/Sung-Trau-Phomai.jpg",
+      "https://savourebakery.com/storage/images/Sung-Trau-Pho-Mai.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/bun-lat-tron-79.html",
+    "name": "Bun lạt tròn",
+    "category": "Bánh Nướng",
+    "price": "30.000 VNĐ",
+    "description": "Bun lạt tròn",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-15-35-32-17-Thg-3-2026.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/cheese-sausage-94.html",
+    "name": "Cheese sausage",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Cheese sausage",
+    "images": [
+      "https://savourebakery.com/storage/images/Xuc-Xich-Pho-Mai.jpg",
+      "https://savourebakery.com/storage/images/Banh-Xx-Pho-Mai.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/donut-77.html",
+    "name": "Donut",
+    "category": "Bánh Nướng",
+    "price": "17.000 VNĐ",
+    "description": "Donut",
+    "images": [
+      "https://savourebakery.com/storage/images/Donut.jpg",
+      "https://savourebakery.com/storage/images/Donut-Version1.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/hotdog-bun-78.html",
+    "name": "Hotdog bun",
+    "category": "Bánh Nướng",
+    "price": "30.000 VNĐ",
+    "description": "Hotdog bun",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-15-40-15-17-Thg-3-2026.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/mexico-sua-dua-76.html",
+    "name": "Mexico sữa dừa",
+    "category": "Bánh Nướng",
+    "price": "14.000 VNĐ",
+    "description": "Mexico sữa dừa",
+    "images": [
+      "https://savourebakery.com/storage/images/Banh-Mi-Sua-Dua-Mexico.png"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/oc-kem-102.html",
+    "name": "Ốc kem",
+    "category": "Bánh Nướng",
+    "price": "13.000 VNĐ",
+    "description": "Ốc kem",
+    "images": [
+      "https://savourebakery.com/storage/images/Oc-Kem.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-lanh/435559688-832493952241867-2961466335993223250-N.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-lanh/435690701-832493935575202-3875913464495079215-N.jpg",
+      "https://savourebakery.com/storage/images/san-pham/Banh-lanh/442405094-863106552513940-5305185575782718759-N.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/sandwich-ngu-coc-154.html",
+    "name": "Sandwich ngũ cốc",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Sandwich ngũ cốc",
+    "images": [
+      "https://savourebakery.com/storage/images/Z5911906543650-26D407C113Abca010027Ca357706981E.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/sandwich-nho-153.html",
+    "name": "Sandwich nho",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Sandwich nho",
+    "images": [
+      "https://savourebakery.com/storage/images/Z5911906543739-6Ff5D6C08B9B156B9Afadd7A301C1228.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/sandwich-sua-155.html",
+    "name": "Sandwich sữa",
+    "category": "Bánh Nướng",
+    "price": "22.000 VNĐ",
+    "description": "Sandwich sữa",
+    "images": [
+      "https://savourebakery.com/storage/images/Z5911906562767-0B020Bfe92F3Bcc8Dee02Fefa004Fd81.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/set-4-banh-donut-202.html",
+    "name": "Set 4 Bánh Donut",
+    "category": "Bánh Nướng",
+    "price": "48.000 VNĐ",
+    "description": "Set 4 Bánh Donut",
+    "images": [
+      "https://savourebakery.com/storage/images/Img-9440-Donut.jpg",
+      "https://savourebakery.com/storage/images/Img-9441-Donut.jpg"
+    ]
+  },
+  {
+    "url": "https://savourebakery.com/san-pham/standard-sausage-93.html",
+    "name": "Standard sausage",
+    "category": "Bánh Nướng",
+    "price": "19.000 VNĐ",
+    "description": "Standard sausage",
+    "images": [
+      "https://savourebakery.com/storage/images/Chatgpt-Image-14-46-04-16-Thg-3-2026.png"
+    ]
+  }
+]
